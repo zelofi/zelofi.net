@@ -1,0 +1,26 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.center {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+
+.center_buttons {
+    place-items: center;
+    height: 100vh;
+}
+
+.b {
+    border: none;
+    background-color: black;
+    color: white;
+}
+
+.b button:hover {
+    color: white;
+}
